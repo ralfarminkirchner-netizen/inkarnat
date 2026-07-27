@@ -1011,61 +1011,85 @@ textarea:focus, input[type="text"]:focus {
   inset: 0;
   z-index: 3;
   pointer-events: none;
-  overflow: hidden;
+  overflow: visible;
 }
 .node-vid {
   position: absolute;
-  border-radius: 50%;
-  overflow: hidden;
+  border: 0;
+  background: transparent;
   padding: 0;
-  border: 2px solid color-mix(in srgb, var(--deity, #f0c14a) 85%, #fff 0%);
-  box-shadow:
-    0 0 0 1px rgba(0,0,0,0.5),
-    0 0 18px color-mix(in srgb, var(--deity, #f0c14a) 45%, transparent),
-    inset 0 0 20px rgba(0,0,0,0.35);
-  background: #0a0706;
   cursor: pointer;
   pointer-events: auto;
   transform: translateZ(0);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: var(--diam, 88px);
 }
-.node-vid video {
+.node-vid-media {
+  position: relative;
+  width: var(--diam, 88px);
+  height: var(--diam, 88px);
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2.5px solid color-mix(in srgb, var(--deity, #f0c14a) 90%, #fff 5%);
+  box-shadow:
+    0 0 0 1px rgba(0,0,0,0.55),
+    0 0 22px color-mix(in srgb, var(--deity, #f0c14a) 50%, transparent);
+  background: #0a0706;
+  flex-shrink: 0;
+}
+.node-vid-media video,
+.node-vid-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 20%;
   display: block;
   border-radius: 50%;
   pointer-events: none;
 }
-.node-vid-cap {
-  position: absolute;
-  left: 50%;
-  bottom: 10%;
-  transform: translateX(-50%);
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #f3e6d4;
-  text-shadow: 0 1px 4px #000, 0 0 8px #000;
-  white-space: nowrap;
-  max-width: 90%;
-  overflow: hidden;
-  text-overflow: ellipsis;
+.node-vid-label {
+  margin-top: 6px;
+  text-align: center;
+  max-width: 130px;
   pointer-events: none;
-  font-family: var(--font);
+  line-height: 1.15;
 }
-.node-vid.selected {
+.node-vid-name {
+  display: block;
+  font-family: var(--display);
+  font-size: 12px;
+  font-weight: 700;
+  color: #f3e6d4;
+  letter-spacing: 0.02em;
+  text-shadow: 0 1px 6px #000, 0 0 10px rgba(0,0,0,0.9);
+  white-space: normal;
+  word-break: break-word;
+}
+.node-vid-sub {
+  display: block;
+  margin-top: 2px;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--deity, #f0c14a) 85%, #fff 10%);
+  text-shadow: 0 1px 4px #000;
+  white-space: nowrap;
+}
+.node-vid.selected .node-vid-media {
   border-width: 3px;
   border-color: #ffe7a8;
   box-shadow:
-    0 0 0 2px rgba(255,231,168,0.35),
-    0 0 28px color-mix(in srgb, var(--deity, #f0c14a) 55%, transparent);
-  z-index: 4;
+    0 0 0 2px rgba(255,231,168,0.4),
+    0 0 30px color-mix(in srgb, var(--deity, #f0c14a) 60%, transparent);
 }
-.node-vid.off {
+.node-vid.selected .node-vid-name { color: #ffe7a8; }
+.node-vid.off .node-vid-media {
   filter: grayscale(0.85) brightness(0.45);
 }
-.node-vid.off::after {
+.node-vid.off .node-vid-media::after {
   content: 'OFF';
   position: absolute;
   inset: 0;
@@ -1077,6 +1101,25 @@ textarea:focus, input[type="text"]:focus {
   background: rgba(10,7,6,0.45);
 }
 .stage-wrap.pantheon-on .node-videos { display: none !important; }
+
+/* Inspector organ video — never black empty box */
+.organ-video-wrap {
+  aspect-ratio: 1;
+  max-height: 320px;
+  min-height: 200px;
+  background: #050403 center/cover no-repeat;
+  border-bottom: 1px solid color-mix(in srgb, var(--deity, #f0c14a) 40%, transparent);
+  position: relative;
+}
+.organ-video-wrap video,
+.organ-video-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+  display: block;
+  background: #0a0706;
+}
 
 .pack-strip {
   display: flex;

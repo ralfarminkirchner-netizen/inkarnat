@@ -234,25 +234,38 @@
 
       if (deity.video && !this.reducedMotion) {
         const v = document.createElement('video');
-        v.src = deity.video;
+        v.src = deity.video + (deity.video.includes('?') ? '&' : '?') + 'v=4';
         v.loop = true;
         v.muted = true;
+        v.defaultMuted = true;
         v.playsInline = true;
         v.autoplay = true;
-        v.preload = opts.preload || 'metadata';
+        v.preload = 'auto';
         v.playbackRate = this.rate;
-        v.poster = deity.thumb || deity.emblem || '';
+        // no still poster — motion language only
+        v.setAttribute('playsinline', '');
+        v.setAttribute('muted', '');
+        const tryPlay = () => v.play().catch(() => {});
+        v.addEventListener('loadeddata', tryPlay, { once: true });
+        v.addEventListener('canplay', tryPlay, { once: true });
         const io = new IntersectionObserver(
           (entries) => {
             entries.forEach((en) => {
-              if (en.isIntersecting) v.play().catch(() => {});
+              if (en.isIntersecting) tryPlay();
               else v.pause();
             });
           },
-          { threshold: 0.35 }
+          { threshold: 0.2 }
         );
         io.observe(v);
         media.appendChild(v);
+        tryPlay();
+      } else if (deity.video && this.reducedMotion) {
+        // still fallback only for reduced-motion users
+        const img = document.createElement('img');
+        img.src = deity.thumb || deity.emblem || '';
+        img.alt = deity.name;
+        media.appendChild(img);
       } else if (deity.thumb || deity.emblem) {
         const img = document.createElement('img');
         img.src = deity.thumb || deity.emblem;
@@ -417,24 +430,21 @@
       }
       if (d.video) {
         const v = document.createElement('video');
-        v.src = d.video;
+        v.src = d.video + (d.video.includes('?') ? '&' : '?') + 'v=4';
         v.loop = true;
         v.muted = true;
+        v.defaultMuted = true;
         v.playsInline = true;
         v.autoplay = true;
+        v.preload = 'auto';
         v.playbackRate = this.rate;
-        v.poster = d.thumb || '';
-        v.addEventListener(
-          'loadeddata',
-          () => {
-            try {
-              v.currentTime = 0.05;
-            } catch (_) {}
-            v.play().catch(() => {});
-          },
-          { once: true }
-        );
-        v.play().catch(() => {});
+        v.setAttribute('playsinline', '');
+        v.setAttribute('muted', '');
+        // motion only — no still poster freeze
+        const tryPlay = () => v.play().catch(() => {});
+        v.addEventListener('loadeddata', tryPlay, { once: true });
+        v.addEventListener('canplay', tryPlay, { once: true });
+        tryPlay();
         vidBox.appendChild(v);
       } else if (d.emblem || d.thumb) {
         const img = document.createElement('img');

@@ -9,8 +9,9 @@
 
   function ringLayout(w, h, organs) {
     const cx = w * 0.5;
-    const cy = h * 0.48;
-    const R = Math.min(w, h) * 0.34;
+    const cy = h * 0.44;
+    // leave room for labels under nodes
+    const R = Math.min(w, h) * 0.30;
     return organs.map((o, i) => {
       const a = -Math.PI / 2 + (i / organs.length) * Math.PI * 2;
       return {
@@ -18,7 +19,7 @@
         x: cx + Math.cos(a) * R,
         y: cy + Math.sin(a) * R,
         a,
-        r: 28 + o.capacity * 14,
+        r: 36 + o.capacity * 10,
       };
     });
   }
@@ -299,7 +300,7 @@
 
   function drawRingExtras(ctx, w, h, t, metrics) {
     const cx = w * 0.5;
-    const cy = h * 0.48;
+    const cy = h * 0.46;
     for (let i = 1; i <= 4; i++) {
       ctx.beginPath();
       ctx.arc(cx, cy, Math.min(w, h) * (0.12 + i * 0.08), 0, Math.PI * 2);
@@ -324,19 +325,7 @@
     ctx.font = '11px Outfit, system-ui, sans-serif';
     ctx.fillStyle = 'rgba(230,200,160,0.75)';
     ctx.fillText('KOHÄRENZ', cx, cy + 14);
-
-    if (metrics.humanLoad != null) {
-      ctx.beginPath();
-      ctx.moveTo(cx, cy + R + 10);
-      ctx.lineTo(cx - 80 - metrics.humanLoad * 40, h - 30);
-      ctx.lineTo(cx + 80 + metrics.humanLoad * 40, h - 30);
-      ctx.closePath();
-      ctx.fillStyle = `rgba(232,93,76,${0.07 + metrics.humanLoad * 0.1})`;
-      ctx.fill();
-      ctx.fillStyle = 'rgba(232,93,76,0.75)';
-      ctx.font = '10px Outfit, sans-serif';
-      ctx.fillText('HUMAN AUTHORITY FIELD', cx, h - 16);
-    }
+    // no triangle / "authority field" — noise
   }
 
   function drawMatrix(ctx, w, h, project) {

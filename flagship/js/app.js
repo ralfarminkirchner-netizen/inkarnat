@@ -114,10 +114,16 @@
         el.dataset.organ = o.id;
         const mediaWrap = document.createElement('div');
         mediaWrap.className = 'node-vid-media';
-        const cap = document.createElement('span');
-        cap.className = 'node-vid-cap';
+        const label = document.createElement('div');
+        label.className = 'node-vid-label';
+        const nameEl = document.createElement('strong');
+        nameEl.className = 'node-vid-name';
+        const subEl = document.createElement('span');
+        subEl.className = 'node-vid-sub';
+        label.appendChild(nameEl);
+        label.appendChild(subEl);
         el.appendChild(mediaWrap);
-        el.appendChild(cap);
+        el.appendChild(label);
         el.addEventListener('click', (ev) => {
           ev.stopPropagation();
           exec('select_organ', { id: o.id });
@@ -125,20 +131,27 @@
           refreshChrome();
         });
         layer.appendChild(el);
-        entry = { el, mediaWrap, cap, src: '', kind: '' };
+        entry = { el, mediaWrap, nameEl, subEl, src: '', kind: '' };
         nodeVidMap.set(o.id, entry);
       }
 
-      const diam = Math.max(52, Math.min(120, (L.r || 40) * 2));
+      // larger circles; label sits outside below
+      const diam = Math.max(72, Math.min(128, (L.r || 40) * 2.15));
+      const labelH = 36;
       entry.el.style.width = diam + 'px';
-      entry.el.style.height = diam + 'px';
+      entry.el.style.height = diam + labelH + 'px';
       entry.el.style.left = L.x - diam / 2 + 'px';
       entry.el.style.top = L.y - diam / 2 + 'px';
       entry.el.style.setProperty('--deity', face.color || o.color);
+      entry.el.style.setProperty('--diam', diam + 'px');
       entry.el.classList.toggle('selected', state.project.selectedOrganId === o.id);
       entry.el.classList.toggle('off', !o.enabled);
-      entry.el.setAttribute('aria-label', face.name || o.name);
-      entry.cap.textContent = (face.name || '').split(/[\s/]/)[0] || o.short || o.name;
+      entry.el.setAttribute('aria-label', (face.name || o.name) + ' · ' + (o.short || o.name));
+
+      // FULL names — never truncate with ellipsis mid-word
+      const fullName = (face.name || o.archetype?.name || o.name || '').trim();
+      entry.nameEl.textContent = fullName;
+      entry.subEl.textContent = (o.short || o.name) + ' · S' + o.autonomy;
 
       const kind = face.video ? 'video' : 'img';
       const src = face.video || face.emblem || face.thumb;
@@ -150,19 +163,25 @@
           const v = document.createElement('video');
           v.loop = true;
           v.muted = true;
+          v.defaultMuted = true;
           v.playsInline = true;
           v.autoplay = true;
           v.preload = 'auto';
-          v.poster = face.thumb || face.emblem || '';
-          v.src = face.video;
+          // no poster freeze — play motion immediately
           v.setAttribute('playsinline', '');
+          v.setAttribute('webkit-playsinline', '');
+          v.setAttribute('muted', '');
+          v.src = face.video + (face.video.includes('?') ? '&' : '?') + 'v=3';
           entry.mediaWrap.appendChild(v);
-          v.play().catch(() => {});
+          const tryPlay = () => v.play().catch(() => {});
+          v.addEventListener('loadeddata', tryPlay, { once: true });
+          v.addEventListener('canplay', tryPlay, { once: true });
+          tryPlay();
           entry.video = v;
         } else {
           const img = document.createElement('img');
           img.src = src;
-          img.alt = face.name || '';
+          img.alt = fullName;
           entry.mediaWrap.appendChild(img);
           entry.video = null;
         }
@@ -557,11 +576,11 @@
 
     const videoBlock = face && (face.video || face.emblem || face.thumb)
       ? `<div class="panel organ-video-panel" style="padding:0;overflow:hidden">
-          <div class="organ-video-wrap" style="--deity:${face.color || o.color}">
+          <div class="organ-video-wrap" style="--deity:${face.color || o.color};${face.thumb ? `background-image:url('${face.thumb}')` : ''}">
             ${
               face.video
-                ? `<video id="organVideo" src="${face.video}" poster="${face.thumb || face.emblem || ''}" loop muted playsinline autoplay></video>`
-                : `<img id="organEmblem" src="${face.emblem || face.thumb}" alt="${escapeHtml(face.name || '')}" style="width:100%;height:100%;object-fit:cover;display:block"/>`
+                ? `<video id="organVideo" src="${face.video}?v=4" loop muted playsinline autoplay preload="auto"></video>`
+                : `<img id="organEmblem" src="${face.emblem || face.thumb}" alt="${escapeHtml(face.name || '')}" />`
             }
           </div>
           <div style="padding:10px 12px">
@@ -663,7 +682,11 @@
     const ov = $('#organVideo');
     if (ov) {
       ov.muted = true;
-      ov.play().catch(() => {});
+      ov.defaultMuted = true;
+      const tryPlay = () => ov.play().catch(() => {});
+      ov.addEventListener('loadeddata', tryPlay, { once: true });
+      ov.addEventListener('canplay', tryPlay, { once: true });
+      tryPlay();
     }
     $('#skinSelect')?.addEventListener('change', (e) => {
       if (!state.project.organSkins) state.project.organSkins = {};
