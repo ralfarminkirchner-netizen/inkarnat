@@ -1,0 +1,350 @@
+{
+  "version": "2.0.0",
+  "title": "INKARNAT Pantheon",
+  "thesis": "Eine Grammatik, viele Häuser. Packs = alternative Home-Doors zu denselben Organ-Funktionen.",
+  "camera_presets": [
+    {
+      "id": "orbit",
+      "label": "Orbit",
+      "desc": "Langsame 360° um die Figur"
+    },
+    {
+      "id": "push",
+      "label": "Push-In",
+      "desc": "Langsame Annäherung"
+    },
+    {
+      "id": "crane",
+      "label": "Crane",
+      "desc": "Steigende Kamerafahrt"
+    },
+    {
+      "id": "circle",
+      "label": "Pantheon Circle",
+      "desc": "Gesamt-Schrein"
+    }
+  ],
+  "core": [
+    {
+      "id": "ganesha",
+      "organId": "mandate",
+      "name": "GANESHA",
+      "epithet": "Pfadöffner",
+      "mantra": "Hindernis → Öffnung",
+      "function": "Mandat · Orientierung · Sinnfeld",
+      "properties": [
+        "orchestration",
+        "threshold",
+        "beginnings",
+        "obstacle-clearing"
+      ],
+      "camera": "orbit",
+      "video": "assets/pantheon/videos/ganesha.mp4",
+      "thumb": "assets/pantheon/thumbs/ganesha.jpg",
+      "color": "#f0c14a",
+      "duration": 8
+    },
+    {
+      "id": "vishvakarma",
+      "organId": "builder",
+      "name": "VISHVAKARMA",
+      "epithet": "Baumeister",
+      "mantra": "Stoff → Form",
+      "function": "Builder · Fertigung · Assemblierung",
+      "properties": [
+        "craft",
+        "structure",
+        "blueprint",
+        "making"
+      ],
+      "camera": "crane",
+      "video": "assets/pantheon/videos/vishvakarma.mp4",
+      "thumb": "assets/pantheon/thumbs/vishvakarma.jpg",
+      "color": "#e8a54b",
+      "duration": 8
+    },
+    {
+      "id": "saraswati",
+      "organId": "review",
+      "name": "SARASWATI",
+      "epithet": "Erkenntnis",
+      "mantra": "Rauschen → Klarheit",
+      "function": "Review · Analyse · Wissen",
+      "properties": [
+        "knowledge",
+        "critique",
+        "clarity",
+        "arts"
+      ],
+      "camera": "orbit",
+      "video": "assets/pantheon/videos/saraswati.mp4",
+      "thumb": "assets/pantheon/thumbs/saraswati.jpg",
+      "color": "#5ecf9a",
+      "duration": 8
+    },
+    {
+      "id": "durga",
+      "organId": "security",
+      "name": "DURGA",
+      "epithet": "Schild",
+      "mantra": "Bedrohung → Grenze",
+      "function": "Security · Schutz · Abschirmung",
+      "properties": [
+        "protection",
+        "boundary",
+        "courage",
+        "isolation"
+      ],
+      "camera": "push",
+      "video": "assets/pantheon/videos/durga.mp4",
+      "thumb": "assets/pantheon/thumbs/durga.jpg",
+      "color": "#d4a017",
+      "duration": 8
+    },
+    {
+      "id": "shiva",
+      "organId": "repair",
+      "name": "SHIVA NATARAJA",
+      "epithet": "Verwandler",
+      "mantra": "Zerfall → Tanz",
+      "function": "Repair · Rekonstitution · Hot-swap",
+      "properties": [
+        "transformation",
+        "destruction-as-service",
+        "rhythm",
+        "renewal"
+      ],
+      "camera": "crane",
+      "video": "assets/pantheon/videos/shiva.mp4",
+      "thumb": "assets/pantheon/thumbs/shiva.jpg",
+      "color": "#e07a3a",
+      "duration": 8
+    },
+    {
+      "id": "agni",
+      "organId": "verifier",
+      "name": "AGNI",
+      "epithet": "Feuer & Waage",
+      "mantra": "Behauptung → Prüfung",
+      "function": "Unabhängige Verifikation · Anti-Selbstbetrug",
+      "properties": [
+        "purification",
+        "measurement",
+        "truth-fire",
+        "scales"
+      ],
+      "camera": "orbit",
+      "video": "assets/pantheon/videos/agni.mp4",
+      "thumb": "assets/pantheon/thumbs/agni.jpg",
+      "color": "#f3d48b",
+      "duration": 8
+    },
+    {
+      "id": "vishnu",
+      "organId": "governance",
+      "name": "VISHNU",
+      "epithet": "Erhalter",
+      "mantra": "Chaos → Orbit",
+      "function": "Governance · Regelung · Balance",
+      "properties": [
+        "preservation",
+        "orbit",
+        "power-distribution",
+        "stability"
+      ],
+      "camera": "orbit",
+      "video": "assets/pantheon/videos/vishnu.mp4",
+      "thumb": "assets/pantheon/thumbs/vishnu.jpg",
+      "color": "#9b7bff",
+      "duration": 8
+    },
+    {
+      "id": "dvarapala",
+      "organId": "human",
+      "name": "DWĀRAPĀLA",
+      "epithet": "Mensch an der Schwelle",
+      "mantra": "Autonomie → Autorität",
+      "function": "Human Gate · Verantwortung · Freigabe",
+      "properties": [
+        "human-authority",
+        "threshold",
+        "ethics",
+        "ratification"
+      ],
+      "camera": "push",
+      "video": "assets/pantheon/videos/dvarapala.mp4",
+      "thumb": "assets/pantheon/thumbs/dvarapala.jpg",
+      "color": "#e85d4c",
+      "duration": 8,
+      "note": "Keine Gottheit ersetzt den Menschen hier."
+    }
+  ],
+  "extended": [
+    {
+      "id": "shiva-featured",
+      "aliasOf": "shiva",
+      "organId": "repair",
+      "name": "SHIVA NATARAJA",
+      "epithet": "Verwandler · Tanz",
+      "mantra": "Zerfall → Tanz",
+      "function": "Repair · Transformation · Rhythmus",
+      "properties": [
+        "transformation",
+        "destruction-as-service",
+        "rhythm",
+        "renewal"
+      ],
+      "color": "#e07a3a",
+      "slot": "featured",
+      "featured": true,
+      "video": "assets/pantheon/videos/shiva.mp4",
+      "thumb": "assets/pantheon/thumbs/shiva.jpg",
+      "duration": 8
+    },
+    {
+      "id": "ishvara",
+      "organId": null,
+      "name": "ISHVARA",
+      "epithet": "Höchster Herr · Bewusstsein",
+      "mantra": "Vielheit → Einheit",
+      "function": "Souveränität · Stillpunkt · Überblick",
+      "properties": [
+        "sovereignty",
+        "consciousness",
+        "still-point",
+        "overview"
+      ],
+      "color": "#c9a227",
+      "slot": "featured",
+      "featured": true,
+      "video": "assets/pantheon/videos/ishvara.mp4",
+      "thumb": "assets/pantheon/thumbs/ishvara.jpg",
+      "duration": 8,
+      "note": "Ishvara: der stille Herr über dem System — nicht Operator, sondern Horizont."
+    },
+    {
+      "id": "parvati",
+      "organId": null,
+      "name": "SHAKTI / PĀRVATĪ",
+      "epithet": "Schöpferische Kraft",
+      "mantra": "Potential → Leben",
+      "function": "Energie · Beziehung · Verkörperung",
+      "properties": [
+        "shakti",
+        "embodiment",
+        "creative-power",
+        "relation"
+      ],
+      "color": "#e8a0bf",
+      "slot": "featured",
+      "featured": true,
+      "video": "assets/pantheon/videos/parvati.mp4",
+      "thumb": "assets/pantheon/thumbs/parvati.jpg",
+      "duration": 8,
+      "note": "Shakti/Pārvatī: ohne Kraft bleibt Form tot — Verkörperung des Systems."
+    },
+    {
+      "id": "krishna",
+      "organId": null,
+      "name": "KRISHNA",
+      "epithet": "Spiel · Liebe · Führung",
+      "mantra": "Schwere → Leichtigkeit",
+      "function": "Führung mit Spiel · Bindung · Ruf",
+      "properties": [
+        "lila",
+        "devotion",
+        "guidance",
+        "play"
+      ],
+      "color": "#5b8def",
+      "slot": "featured",
+      "featured": true,
+      "video": "assets/pantheon/videos/krishna.mp4",
+      "thumb": "assets/pantheon/thumbs/krishna.jpg",
+      "duration": 8,
+      "note": "Krishna: Führung ohne Zwang — der Ruf, der Systeme in Bewegung bringt."
+    },
+    {
+      "id": "lakshmi",
+      "organId": null,
+      "name": "LAKSHMI",
+      "epithet": "Fülle",
+      "mantra": "Mangel → Überfluss",
+      "function": "Ressourcen · Wert · Sustain",
+      "properties": [
+        "abundance",
+        "value",
+        "flow-of-means"
+      ],
+      "color": "#e8a0bf",
+      "slot": "extended",
+      "video": "assets/pantheon/videos/lakshmi.mp4",
+      "thumb": "assets/pantheon/thumbs/lakshmi.jpg",
+      "duration": 6
+    },
+    {
+      "id": "kali",
+      "organId": null,
+      "name": "KALI",
+      "epithet": "Radikale Klarheit",
+      "mantra": "Illusion → Schnitt",
+      "function": "Hard reset · Tabu-Bruch · Ego-Cut",
+      "properties": [
+        "radical-truth",
+        "hard-reset",
+        "taboo"
+      ],
+      "color": "#c44b8a",
+      "slot": "extended",
+      "video": "assets/pantheon/videos/kali.mp4",
+      "thumb": "assets/pantheon/thumbs/kali.jpg",
+      "duration": 6
+    },
+    {
+      "id": "hanuman",
+      "organId": null,
+      "name": "HANUMAN",
+      "epithet": "Devotion in Motion",
+      "mantra": "Last → Sprung",
+      "function": "Execution energy · Loyalty · Carry",
+      "properties": [
+        "devotion",
+        "force",
+        "delivery"
+      ],
+      "color": "#e07a3a",
+      "slot": "extended",
+      "video": "assets/pantheon/videos/hanuman.mp4",
+      "thumb": "assets/pantheon/thumbs/hanuman.jpg",
+      "duration": 6
+    },
+    {
+      "id": "brahma",
+      "organId": null,
+      "name": "BRAHMA",
+      "epithet": "Vier Richtungen",
+      "mantra": "Leere → Welt",
+      "function": "Genesis · Schema · First principles",
+      "properties": [
+        "creation",
+        "schema",
+        "origins"
+      ],
+      "color": "#e8e0d0",
+      "slot": "extended",
+      "video": "assets/pantheon/videos/brahma.mp4",
+      "thumb": "assets/pantheon/thumbs/brahma.jpg",
+      "duration": 6
+    }
+  ],
+  "reels": [
+    {
+      "id": "pantheon-circle",
+      "name": "Pantheon Circle",
+      "video": "assets/pantheon/videos/pantheon-circle.mp4",
+      "aspect": "16:9",
+      "duration": 10
+    }
+  ],
+  "packsUrl": "assets/pantheon/packs.json"
+}

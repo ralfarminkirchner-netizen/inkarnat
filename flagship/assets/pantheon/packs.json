@@ -1,0 +1,1098 @@
+{
+  "version": "2.0.0",
+  "thesis": "Eine Grammatik, viele Häuser. Packs = alternative Home-Doors zu denselben Organ-Funktionen.",
+  "packs": [
+    {
+      "id": "abstract",
+      "label": "Abstrakt / Organe",
+      "desc": "Nur die Architektur-Grammatik — wie vorher, ohne Mythos.",
+      "mood": "system"
+    },
+    {
+      "id": "deities",
+      "label": "Gottheiten",
+      "desc": "Sakrale Funktions-Metaphern (Ganesha…Dwārapāla + Erweiterungen).",
+      "mood": "sacred"
+    },
+    {
+      "id": "technical",
+      "label": "Technisch",
+      "desc": "Firmware, Compiler, Specs, Probes — Engineering-Logik.",
+      "mood": "tech"
+    },
+    {
+      "id": "scientific",
+      "label": "Wissenschaft",
+      "desc": "Hypothese, Experiment, Messung, Peer Review.",
+      "mood": "lab"
+    },
+    {
+      "id": "artistic",
+      "label": "Künstlerisch",
+      "desc": "Intention, Handwerk, Kritik, Resonanz, Publikum.",
+      "mood": "atelier"
+    },
+    {
+      "id": "playful",
+      "label": "Spielerisch / Kindlich",
+      "desc": "Quest, Bauen, Schauen, Schild, Nochmal, Check, Regeln, Du.",
+      "mood": "play"
+    },
+    {
+      "id": "garden",
+      "label": "Garten / Natur",
+      "desc": "Samen, Wachsen, Sinne, Hecke, Kompost, Frucht, Jahreszeit, Gärtner:in.",
+      "mood": "nature"
+    }
+  ],
+  "skins": [
+    {
+      "id": "abstract__mandate",
+      "pack": "abstract",
+      "organId": "mandate",
+      "name": "MANDAT",
+      "epithet": "Sinnfeld",
+      "mantra": "Zweck setzen",
+      "function": "Mandat · Orientierung · Sinnfeld",
+      "properties": [
+        "abstract",
+        "mandate"
+      ],
+      "color": "#f0c14a",
+      "glyph": "◇",
+      "emblem": "assets/pantheon/emblems/abstract__mandate.svg",
+      "thumb": "assets/pantheon/emblems/abstract__mandate.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "abstract__builder",
+      "pack": "abstract",
+      "organId": "builder",
+      "name": "BUILDER",
+      "epithet": "Fertigung",
+      "mantra": "Stoff → Form",
+      "function": "Builder · Fertigung · Assemblierung",
+      "properties": [
+        "abstract",
+        "builder"
+      ],
+      "color": "#e8a54b",
+      "glyph": "▣",
+      "emblem": "assets/pantheon/emblems/abstract__builder.svg",
+      "thumb": "assets/pantheon/emblems/abstract__builder.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "abstract__review",
+      "pack": "abstract",
+      "organId": "review",
+      "name": "REVIEW",
+      "epithet": "Erkenntnis",
+      "mantra": "Spur lesen",
+      "function": "Review · Analyse · Wissen",
+      "properties": [
+        "abstract",
+        "review"
+      ],
+      "color": "#5ecf9a",
+      "glyph": "◎",
+      "emblem": "assets/pantheon/emblems/abstract__review.svg",
+      "thumb": "assets/pantheon/emblems/abstract__review.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "abstract__security",
+      "pack": "abstract",
+      "organId": "security",
+      "name": "SECURITY",
+      "epithet": "Grenze",
+      "mantra": "Schützen",
+      "function": "Security · Schutz · Abschirmung",
+      "properties": [
+        "abstract",
+        "security"
+      ],
+      "color": "#d4a017",
+      "glyph": "⬡",
+      "emblem": "assets/pantheon/emblems/abstract__security.svg",
+      "thumb": "assets/pantheon/emblems/abstract__security.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "abstract__repair",
+      "pack": "abstract",
+      "organId": "repair",
+      "name": "REPAIR",
+      "epithet": "Rekonstitution",
+      "mantra": "Zerfall → Neu",
+      "function": "Repair · Rekonstitution · Hot-swap",
+      "properties": [
+        "abstract",
+        "repair"
+      ],
+      "color": "#e07a3a",
+      "glyph": "↻",
+      "emblem": "assets/pantheon/emblems/abstract__repair.svg",
+      "thumb": "assets/pantheon/emblems/abstract__repair.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "abstract__verifier",
+      "pack": "abstract",
+      "organId": "verifier",
+      "name": "VERIFIER",
+      "epithet": "Messung",
+      "mantra": "Prüfen",
+      "function": "Unabhängige Verifikation · Anti-Selbstbetrug",
+      "properties": [
+        "abstract",
+        "verifier"
+      ],
+      "color": "#f3d48b",
+      "glyph": "⚖",
+      "emblem": "assets/pantheon/emblems/abstract__verifier.svg",
+      "thumb": "assets/pantheon/emblems/abstract__verifier.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "abstract__governance",
+      "pack": "abstract",
+      "organId": "governance",
+      "name": "GOVERNANCE",
+      "epithet": "Orbit",
+      "mantra": "Regeln",
+      "function": "Governance · Regelung · Balance",
+      "properties": [
+        "abstract",
+        "governance"
+      ],
+      "color": "#9b7bff",
+      "glyph": "◉",
+      "emblem": "assets/pantheon/emblems/abstract__governance.svg",
+      "thumb": "assets/pantheon/emblems/abstract__governance.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "abstract__human",
+      "pack": "abstract",
+      "organId": "human",
+      "name": "HUMAN GATE",
+      "epithet": "Schwelle",
+      "mantra": "Freigabe",
+      "function": "Human Gate · Verantwortung · Freigabe",
+      "properties": [
+        "abstract",
+        "human"
+      ],
+      "color": "#e85d4c",
+      "glyph": "⌂",
+      "emblem": "assets/pantheon/emblems/abstract__human.svg",
+      "thumb": "assets/pantheon/emblems/abstract__human.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "ganesha",
+      "pack": "deities",
+      "organId": "mandate",
+      "name": "GANESHA",
+      "epithet": "Pfadöffner",
+      "mantra": "Hindernis → Öffnung",
+      "function": "Mandat · Orientierung · Sinnfeld",
+      "properties": [
+        "orchestration",
+        "threshold",
+        "beginnings",
+        "obstacle-clearing"
+      ],
+      "color": "#f0c14a",
+      "glyph": "✧",
+      "emblem": "assets/pantheon/emblems/deities__mandate.svg",
+      "thumb": "assets/pantheon/thumbs/ganesha.jpg",
+      "slot": "pack",
+      "video": "assets/pantheon/videos/ganesha.mp4",
+      "duration": 8,
+      "camera": "orbit"
+    },
+    {
+      "id": "vishvakarma",
+      "pack": "deities",
+      "organId": "builder",
+      "name": "VISHVAKARMA",
+      "epithet": "Baumeister",
+      "mantra": "Stoff → Form",
+      "function": "Builder · Fertigung · Assemblierung",
+      "properties": [
+        "craft",
+        "structure",
+        "blueprint",
+        "making"
+      ],
+      "color": "#e8a54b",
+      "glyph": "✧",
+      "emblem": "assets/pantheon/emblems/deities__builder.svg",
+      "thumb": "assets/pantheon/thumbs/vishvakarma.jpg",
+      "slot": "pack",
+      "video": "assets/pantheon/videos/vishvakarma.mp4",
+      "duration": 8,
+      "camera": "crane"
+    },
+    {
+      "id": "saraswati",
+      "pack": "deities",
+      "organId": "review",
+      "name": "SARASWATI",
+      "epithet": "Erkenntnis",
+      "mantra": "Rauschen → Klarheit",
+      "function": "Review · Analyse · Wissen",
+      "properties": [
+        "knowledge",
+        "critique",
+        "clarity",
+        "arts"
+      ],
+      "color": "#5ecf9a",
+      "glyph": "✧",
+      "emblem": "assets/pantheon/emblems/deities__review.svg",
+      "thumb": "assets/pantheon/thumbs/saraswati.jpg",
+      "slot": "pack",
+      "video": "assets/pantheon/videos/saraswati.mp4",
+      "duration": 8,
+      "camera": "orbit"
+    },
+    {
+      "id": "durga",
+      "pack": "deities",
+      "organId": "security",
+      "name": "DURGA",
+      "epithet": "Schild",
+      "mantra": "Bedrohung → Grenze",
+      "function": "Security · Schutz · Abschirmung",
+      "properties": [
+        "protection",
+        "boundary",
+        "courage",
+        "isolation"
+      ],
+      "color": "#d4a017",
+      "glyph": "✧",
+      "emblem": "assets/pantheon/emblems/deities__security.svg",
+      "thumb": "assets/pantheon/thumbs/durga.jpg",
+      "slot": "pack",
+      "video": "assets/pantheon/videos/durga.mp4",
+      "duration": 8,
+      "camera": "push"
+    },
+    {
+      "id": "shiva",
+      "pack": "deities",
+      "organId": "repair",
+      "name": "SHIVA NATARAJA",
+      "epithet": "Verwandler",
+      "mantra": "Zerfall → Tanz",
+      "function": "Repair · Rekonstitution · Hot-swap",
+      "properties": [
+        "transformation",
+        "destruction-as-service",
+        "rhythm",
+        "renewal"
+      ],
+      "color": "#e07a3a",
+      "glyph": "✧",
+      "emblem": "assets/pantheon/emblems/deities__repair.svg",
+      "thumb": "assets/pantheon/thumbs/shiva.jpg",
+      "slot": "pack",
+      "video": "assets/pantheon/videos/shiva.mp4",
+      "duration": 8,
+      "camera": "crane"
+    },
+    {
+      "id": "agni",
+      "pack": "deities",
+      "organId": "verifier",
+      "name": "AGNI",
+      "epithet": "Feuer & Waage",
+      "mantra": "Behauptung → Prüfung",
+      "function": "Unabhängige Verifikation · Anti-Selbstbetrug",
+      "properties": [
+        "purification",
+        "measurement",
+        "truth-fire",
+        "scales"
+      ],
+      "color": "#f3d48b",
+      "glyph": "✧",
+      "emblem": "assets/pantheon/emblems/deities__verifier.svg",
+      "thumb": "assets/pantheon/thumbs/agni.jpg",
+      "slot": "pack",
+      "video": "assets/pantheon/videos/agni.mp4",
+      "duration": 8,
+      "camera": "orbit"
+    },
+    {
+      "id": "vishnu",
+      "pack": "deities",
+      "organId": "governance",
+      "name": "VISHNU",
+      "epithet": "Erhalter",
+      "mantra": "Chaos → Orbit",
+      "function": "Governance · Regelung · Balance",
+      "properties": [
+        "preservation",
+        "orbit",
+        "power-distribution",
+        "stability"
+      ],
+      "color": "#9b7bff",
+      "glyph": "✧",
+      "emblem": "assets/pantheon/emblems/deities__governance.svg",
+      "thumb": "assets/pantheon/thumbs/vishnu.jpg",
+      "slot": "pack",
+      "video": "assets/pantheon/videos/vishnu.mp4",
+      "duration": 8,
+      "camera": "orbit"
+    },
+    {
+      "id": "dvarapala",
+      "pack": "deities",
+      "organId": "human",
+      "name": "DWĀRAPĀLA",
+      "epithet": "Mensch an der Schwelle",
+      "mantra": "Autonomie → Autorität",
+      "function": "Human Gate · Verantwortung · Freigabe",
+      "properties": [
+        "human-authority",
+        "threshold",
+        "ethics",
+        "ratification"
+      ],
+      "color": "#e85d4c",
+      "glyph": "✧",
+      "emblem": "assets/pantheon/emblems/deities__human.svg",
+      "thumb": "assets/pantheon/thumbs/dvarapala.jpg",
+      "slot": "pack",
+      "video": "assets/pantheon/videos/dvarapala.mp4",
+      "duration": 8,
+      "camera": "push"
+    },
+    {
+      "id": "technical__mandate",
+      "pack": "technical",
+      "organId": "mandate",
+      "name": "SPEC / CHARTER",
+      "epithet": "Anforderungsraum",
+      "mantra": "Scope locken",
+      "function": "Mandat · Orientierung · Sinnfeld",
+      "properties": [
+        "technical",
+        "mandate"
+      ],
+      "color": "#6ecbff",
+      "glyph": "⌘",
+      "emblem": "assets/pantheon/emblems/technical__mandate.svg",
+      "thumb": "assets/pantheon/emblems/technical__mandate.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "technical__builder",
+      "pack": "technical",
+      "organId": "builder",
+      "name": "COMPILER / BUILD",
+      "epithet": "Pipeline",
+      "mantra": "Source → Artifact",
+      "function": "Builder · Fertigung · Assemblierung",
+      "properties": [
+        "technical",
+        "builder"
+      ],
+      "color": "#4da3ff",
+      "glyph": "⚙",
+      "emblem": "assets/pantheon/emblems/technical__builder.svg",
+      "thumb": "assets/pantheon/emblems/technical__builder.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "technical__review",
+      "pack": "technical",
+      "organId": "review",
+      "name": "CODE REVIEW",
+      "epithet": "Diff-Lesen",
+      "mantra": "Signal aus Noise",
+      "function": "Review · Analyse · Wissen",
+      "properties": [
+        "technical",
+        "review"
+      ],
+      "color": "#3dd6c6",
+      "glyph": "⌕",
+      "emblem": "assets/pantheon/emblems/technical__review.svg",
+      "thumb": "assets/pantheon/emblems/technical__review.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "technical__security",
+      "pack": "technical",
+      "organId": "security",
+      "name": "FIREWALL / IAM",
+      "epithet": "Perimeter",
+      "mantra": "Deny by default",
+      "function": "Security · Schutz · Abschirmung",
+      "properties": [
+        "technical",
+        "security"
+      ],
+      "color": "#5b8def",
+      "glyph": "⛨",
+      "emblem": "assets/pantheon/emblems/technical__security.svg",
+      "thumb": "assets/pantheon/emblems/technical__security.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "technical__repair",
+      "pack": "technical",
+      "organId": "repair",
+      "name": "HOTFIX / SRE",
+      "epithet": "Recovery",
+      "mantra": "Break → Patch",
+      "function": "Repair · Rekonstitution · Hot-swap",
+      "properties": [
+        "technical",
+        "repair"
+      ],
+      "color": "#ff8c42",
+      "glyph": "🔧",
+      "emblem": "assets/pantheon/emblems/technical__repair.svg",
+      "thumb": "assets/pantheon/emblems/technical__repair.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "technical__verifier",
+      "pack": "technical",
+      "organId": "verifier",
+      "name": "PROBE / CI",
+      "epithet": "Tests",
+      "mantra": "Behauptung → Grün",
+      "function": "Unabhängige Verifikation · Anti-Selbstbetrug",
+      "properties": [
+        "technical",
+        "verifier"
+      ],
+      "color": "#7af0c0",
+      "glyph": "✓",
+      "emblem": "assets/pantheon/emblems/technical__verifier.svg",
+      "thumb": "assets/pantheon/emblems/technical__verifier.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "technical__governance",
+      "pack": "technical",
+      "organId": "governance",
+      "name": "ORCHESTRATOR",
+      "epithet": "Control plane",
+      "mantra": "Schedule & policy",
+      "function": "Governance · Regelung · Balance",
+      "properties": [
+        "technical",
+        "governance"
+      ],
+      "color": "#a78bfa",
+      "glyph": "⧉",
+      "emblem": "assets/pantheon/emblems/technical__governance.svg",
+      "thumb": "assets/pantheon/emblems/technical__governance.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "technical__human",
+      "pack": "technical",
+      "organId": "human",
+      "name": "AUTH GATE",
+      "epithet": "Operator",
+      "mantra": "Human approve",
+      "function": "Human Gate · Verantwortung · Freigabe",
+      "properties": [
+        "technical",
+        "human"
+      ],
+      "color": "#ff6b6b",
+      "glyph": "🔑",
+      "emblem": "assets/pantheon/emblems/technical__human.svg",
+      "thumb": "assets/pantheon/emblems/technical__human.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "scientific__mandate",
+      "pack": "scientific",
+      "organId": "mandate",
+      "name": "HYPOTHESE",
+      "epithet": "Frageraum",
+      "mantra": "Was zählt als Erfolg?",
+      "function": "Mandat · Orientierung · Sinnfeld",
+      "properties": [
+        "scientific",
+        "mandate"
+      ],
+      "color": "#7dd3fc",
+      "glyph": "h₀",
+      "emblem": "assets/pantheon/emblems/scientific__mandate.svg",
+      "thumb": "assets/pantheon/emblems/scientific__mandate.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "scientific__builder",
+      "pack": "scientific",
+      "organId": "builder",
+      "name": "EXPERIMENT",
+      "epithet": "Aufbau",
+      "mantra": "Versuch anlegen",
+      "function": "Builder · Fertigung · Assemblierung",
+      "properties": [
+        "scientific",
+        "builder"
+      ],
+      "color": "#38bdf8",
+      "glyph": "Δ",
+      "emblem": "assets/pantheon/emblems/scientific__builder.svg",
+      "thumb": "assets/pantheon/emblems/scientific__builder.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "scientific__review",
+      "pack": "scientific",
+      "organId": "review",
+      "name": "BEOBACHTUNG",
+      "epithet": "Datenblick",
+      "mantra": "Muster sehen",
+      "function": "Review · Analyse · Wissen",
+      "properties": [
+        "scientific",
+        "review"
+      ],
+      "color": "#34d399",
+      "glyph": "⌀",
+      "emblem": "assets/pantheon/emblems/scientific__review.svg",
+      "thumb": "assets/pantheon/emblems/scientific__review.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "scientific__security",
+      "pack": "scientific",
+      "organId": "security",
+      "name": "ISOLATION",
+      "epithet": "Kontrolle",
+      "mantra": "Confounder draußen",
+      "function": "Security · Schutz · Abschirmung",
+      "properties": [
+        "scientific",
+        "security"
+      ],
+      "color": "#fbbf24",
+      "glyph": "⊥",
+      "emblem": "assets/pantheon/emblems/scientific__security.svg",
+      "thumb": "assets/pantheon/emblems/scientific__security.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "scientific__repair",
+      "pack": "scientific",
+      "organId": "repair",
+      "name": "REVISION",
+      "epithet": "Modellwechsel",
+      "mantra": "Falsifikation → Neu",
+      "function": "Repair · Rekonstitution · Hot-swap",
+      "properties": [
+        "scientific",
+        "repair"
+      ],
+      "color": "#fb923c",
+      "glyph": "λ",
+      "emblem": "assets/pantheon/emblems/scientific__repair.svg",
+      "thumb": "assets/pantheon/emblems/scientific__repair.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "scientific__verifier",
+      "pack": "scientific",
+      "organId": "verifier",
+      "name": "MESSUNG",
+      "epithet": "Instrument",
+      "mantra": "Replizierbar",
+      "function": "Unabhängige Verifikation · Anti-Selbstbetrug",
+      "properties": [
+        "scientific",
+        "verifier"
+      ],
+      "color": "#fde68a",
+      "glyph": "μ",
+      "emblem": "assets/pantheon/emblems/scientific__verifier.svg",
+      "thumb": "assets/pantheon/emblems/scientific__verifier.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "scientific__governance",
+      "pack": "scientific",
+      "organId": "governance",
+      "name": "THEORIE",
+      "epithet": "Rahmen",
+      "mantra": "Gesetze halten",
+      "function": "Governance · Regelung · Balance",
+      "properties": [
+        "scientific",
+        "governance"
+      ],
+      "color": "#c4b5fd",
+      "glyph": "Σ",
+      "emblem": "assets/pantheon/emblems/scientific__governance.svg",
+      "thumb": "assets/pantheon/emblems/scientific__governance.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "scientific__human",
+      "pack": "scientific",
+      "organId": "human",
+      "name": "PEER REVIEW",
+      "epithet": "Gemeinschaft",
+      "mantra": "Ratifikation",
+      "function": "Human Gate · Verantwortung · Freigabe",
+      "properties": [
+        "scientific",
+        "human"
+      ],
+      "color": "#f472b6",
+      "glyph": "¶",
+      "emblem": "assets/pantheon/emblems/scientific__human.svg",
+      "thumb": "assets/pantheon/emblems/scientific__human.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "artistic__mandate",
+      "pack": "artistic",
+      "organId": "mandate",
+      "name": "INTENTION",
+      "epithet": "Motiv",
+      "mantra": "Wozu dieses Werk?",
+      "function": "Mandat · Orientierung · Sinnfeld",
+      "properties": [
+        "artistic",
+        "mandate"
+      ],
+      "color": "#f0abfc",
+      "glyph": "✧",
+      "emblem": "assets/pantheon/emblems/artistic__mandate.svg",
+      "thumb": "assets/pantheon/emblems/artistic__mandate.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "artistic__builder",
+      "pack": "artistic",
+      "organId": "builder",
+      "name": "HANDWERK",
+      "epithet": "Machen",
+      "mantra": "Material greifen",
+      "function": "Builder · Fertigung · Assemblierung",
+      "properties": [
+        "artistic",
+        "builder"
+      ],
+      "color": "#e879f9",
+      "glyph": "✎",
+      "emblem": "assets/pantheon/emblems/artistic__builder.svg",
+      "thumb": "assets/pantheon/emblems/artistic__builder.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "artistic__review",
+      "pack": "artistic",
+      "organId": "review",
+      "name": "KRITIK",
+      "epithet": "Auge",
+      "mantra": "Form prüfen",
+      "function": "Review · Analyse · Wissen",
+      "properties": [
+        "artistic",
+        "review"
+      ],
+      "color": "#c084fc",
+      "glyph": "◉",
+      "emblem": "assets/pantheon/emblems/artistic__review.svg",
+      "thumb": "assets/pantheon/emblems/artistic__review.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "artistic__security",
+      "pack": "artistic",
+      "organId": "security",
+      "name": "RAHMEN",
+      "epithet": "Bildrand",
+      "mantra": "Was gehört nicht rein",
+      "function": "Security · Schutz · Abschirmung",
+      "properties": [
+        "artistic",
+        "security"
+      ],
+      "color": "#a78bfa",
+      "glyph": "▭",
+      "emblem": "assets/pantheon/emblems/artistic__security.svg",
+      "thumb": "assets/pantheon/emblems/artistic__security.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "artistic__repair",
+      "pack": "artistic",
+      "organId": "repair",
+      "name": "ÜBERMALEN",
+      "epithet": "Rework",
+      "mantra": "Zerstören um zu retten",
+      "function": "Repair · Rekonstitution · Hot-swap",
+      "properties": [
+        "artistic",
+        "repair"
+      ],
+      "color": "#fb7185",
+      "glyph": "♻",
+      "emblem": "assets/pantheon/emblems/artistic__repair.svg",
+      "thumb": "assets/pantheon/emblems/artistic__repair.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "artistic__verifier",
+      "pack": "artistic",
+      "organId": "verifier",
+      "name": "RESONANZ",
+      "epithet": "Klangprobe",
+      "mantra": "Wirkt es?",
+      "function": "Unabhängige Verifikation · Anti-Selbstbetrug",
+      "properties": [
+        "artistic",
+        "verifier"
+      ],
+      "color": "#f9a8d4",
+      "glyph": "♪",
+      "emblem": "assets/pantheon/emblems/artistic__verifier.svg",
+      "thumb": "assets/pantheon/emblems/artistic__verifier.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "artistic__governance",
+      "pack": "artistic",
+      "organId": "governance",
+      "name": "KOMPOSITION",
+      "epithet": "Ordnung",
+      "mantra": "Spannung halten",
+      "function": "Governance · Regelung · Balance",
+      "properties": [
+        "artistic",
+        "governance"
+      ],
+      "color": "#ddd6fe",
+      "glyph": "◈",
+      "emblem": "assets/pantheon/emblems/artistic__governance.svg",
+      "thumb": "assets/pantheon/emblems/artistic__governance.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "artistic__human",
+      "pack": "artistic",
+      "organId": "human",
+      "name": "PUBLIKUM",
+      "epithet": "Blick",
+      "mantra": "Geteilte Erfahrung",
+      "function": "Human Gate · Verantwortung · Freigabe",
+      "properties": [
+        "artistic",
+        "human"
+      ],
+      "color": "#fda4af",
+      "glyph": "👁",
+      "emblem": "assets/pantheon/emblems/artistic__human.svg",
+      "thumb": "assets/pantheon/emblems/artistic__human.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "playful__mandate",
+      "pack": "playful",
+      "organId": "mandate",
+      "name": "QUEST",
+      "epithet": "Auftrag",
+      "mantra": "Was ist das Abenteuer?",
+      "function": "Mandat · Orientierung · Sinnfeld",
+      "properties": [
+        "playful",
+        "mandate"
+      ],
+      "color": "#fde047",
+      "glyph": "★",
+      "emblem": "assets/pantheon/emblems/playful__mandate.svg",
+      "thumb": "assets/pantheon/emblems/playful__mandate.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "playful__builder",
+      "pack": "playful",
+      "organId": "builder",
+      "name": "BAUKASTEN",
+      "epithet": "Lego-Logik",
+      "mantra": "Zusammenstecken",
+      "function": "Builder · Fertigung · Assemblierung",
+      "properties": [
+        "playful",
+        "builder"
+      ],
+      "color": "#facc15",
+      "glyph": "▮",
+      "emblem": "assets/pantheon/emblems/playful__builder.svg",
+      "thumb": "assets/pantheon/emblems/playful__builder.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "playful__review",
+      "pack": "playful",
+      "organId": "review",
+      "name": "LUPE",
+      "epithet": "Hinschauen",
+      "mantra": "Was ist komisch?",
+      "function": "Review · Analyse · Wissen",
+      "properties": [
+        "playful",
+        "review"
+      ],
+      "color": "#a3e635",
+      "glyph": "🔍",
+      "emblem": "assets/pantheon/emblems/playful__review.svg",
+      "thumb": "assets/pantheon/emblems/playful__review.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "playful__security",
+      "pack": "playful",
+      "organId": "security",
+      "name": "SCHILD",
+      "epithet": "Sicher",
+      "mantra": "Nicht wehtun",
+      "function": "Security · Schutz · Abschirmung",
+      "properties": [
+        "playful",
+        "security"
+      ],
+      "color": "#4ade80",
+      "glyph": "🛡",
+      "emblem": "assets/pantheon/emblems/playful__security.svg",
+      "thumb": "assets/pantheon/emblems/playful__security.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "playful__repair",
+      "pack": "playful",
+      "organId": "repair",
+      "name": "NOCHMAL",
+      "epithet": "Reset",
+      "mantra": "Kaputt → neu versuchen",
+      "function": "Repair · Rekonstitution · Hot-swap",
+      "properties": [
+        "playful",
+        "repair"
+      ],
+      "color": "#fb923c",
+      "glyph": "↺",
+      "emblem": "assets/pantheon/emblems/playful__repair.svg",
+      "thumb": "assets/pantheon/emblems/playful__repair.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "playful__verifier",
+      "pack": "playful",
+      "organId": "verifier",
+      "name": "CHECK!",
+      "epithet": "Stimmt's?",
+      "mantra": "Daumen hoch/runter",
+      "function": "Unabhängige Verifikation · Anti-Selbstbetrug",
+      "properties": [
+        "playful",
+        "verifier"
+      ],
+      "color": "#fcd34d",
+      "glyph": "✓",
+      "emblem": "assets/pantheon/emblems/playful__verifier.svg",
+      "thumb": "assets/pantheon/emblems/playful__verifier.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "playful__governance",
+      "pack": "playful",
+      "organId": "governance",
+      "name": "SPIELREGELN",
+      "epithet": "Fairplay",
+      "mantra": "Alle kennen die Regeln",
+      "function": "Governance · Regelung · Balance",
+      "properties": [
+        "playful",
+        "governance"
+      ],
+      "color": "#c4b5fd",
+      "glyph": "☰",
+      "emblem": "assets/pantheon/emblems/playful__governance.svg",
+      "thumb": "assets/pantheon/emblems/playful__governance.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "playful__human",
+      "pack": "playful",
+      "organId": "human",
+      "name": "DU",
+      "epithet": "Mitspieler",
+      "mantra": "Du entscheidest",
+      "function": "Human Gate · Verantwortung · Freigabe",
+      "properties": [
+        "playful",
+        "human"
+      ],
+      "color": "#fb7185",
+      "glyph": "☺",
+      "emblem": "assets/pantheon/emblems/playful__human.svg",
+      "thumb": "assets/pantheon/emblems/playful__human.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "garden__mandate",
+      "pack": "garden",
+      "organId": "mandate",
+      "name": "SAMEN",
+      "epithet": "Absicht im Boden",
+      "mantra": "Was soll wachsen?",
+      "function": "Mandat · Orientierung · Sinnfeld",
+      "properties": [
+        "garden",
+        "mandate"
+      ],
+      "color": "#86efac",
+      "glyph": "•",
+      "emblem": "assets/pantheon/emblems/garden__mandate.svg",
+      "thumb": "assets/pantheon/emblems/garden__mandate.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "garden__builder",
+      "pack": "garden",
+      "organId": "builder",
+      "name": "WACHSTUM",
+      "epithet": "Trieb",
+      "mantra": "Form aus Erde",
+      "function": "Builder · Fertigung · Assemblierung",
+      "properties": [
+        "garden",
+        "builder"
+      ],
+      "color": "#4ade80",
+      "glyph": "❀",
+      "emblem": "assets/pantheon/emblems/garden__builder.svg",
+      "thumb": "assets/pantheon/emblems/garden__builder.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "garden__review",
+      "pack": "garden",
+      "organId": "review",
+      "name": "SINNE",
+      "epithet": "Beobachten",
+      "mantra": "Blatt lesen",
+      "function": "Review · Analyse · Wissen",
+      "properties": [
+        "garden",
+        "review"
+      ],
+      "color": "#34d399",
+      "glyph": "✿",
+      "emblem": "assets/pantheon/emblems/garden__review.svg",
+      "thumb": "assets/pantheon/emblems/garden__review.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "garden__security",
+      "pack": "garden",
+      "organId": "security",
+      "name": "HECKE",
+      "epithet": "Zaun",
+      "mantra": "Wildnis draußen halten",
+      "function": "Security · Schutz · Abschirmung",
+      "properties": [
+        "garden",
+        "security"
+      ],
+      "color": "#a3e635",
+      "glyph": "⌠",
+      "emblem": "assets/pantheon/emblems/garden__security.svg",
+      "thumb": "assets/pantheon/emblems/garden__security.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "garden__repair",
+      "pack": "garden",
+      "organId": "repair",
+      "name": "KOMPOST",
+      "epithet": "Verwandlung",
+      "mantra": "Tot → Nährstoff",
+      "function": "Repair · Rekonstitution · Hot-swap",
+      "properties": [
+        "garden",
+        "repair"
+      ],
+      "color": "#d97706",
+      "glyph": "🍂",
+      "emblem": "assets/pantheon/emblems/garden__repair.svg",
+      "thumb": "assets/pantheon/emblems/garden__repair.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "garden__verifier",
+      "pack": "garden",
+      "organId": "verifier",
+      "name": "FRUCHT",
+      "epithet": "Ernte-Probe",
+      "mantra": "Reif oder nicht?",
+      "function": "Unabhängige Verifikation · Anti-Selbstbetrug",
+      "properties": [
+        "garden",
+        "verifier"
+      ],
+      "color": "#fbbf24",
+      "glyph": "◉",
+      "emblem": "assets/pantheon/emblems/garden__verifier.svg",
+      "thumb": "assets/pantheon/emblems/garden__verifier.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "garden__governance",
+      "pack": "garden",
+      "organId": "governance",
+      "name": "JAHRESZEIT",
+      "epithet": "Rhythmus",
+      "mantra": "Zyklus halten",
+      "function": "Governance · Regelung · Balance",
+      "properties": [
+        "garden",
+        "governance"
+      ],
+      "color": "#6ee7b7",
+      "glyph": "☽",
+      "emblem": "assets/pantheon/emblems/garden__governance.svg",
+      "thumb": "assets/pantheon/emblems/garden__governance.svg",
+      "slot": "pack"
+    },
+    {
+      "id": "garden__human",
+      "pack": "garden",
+      "organId": "human",
+      "name": "GÄRTNER:IN",
+      "epithet": "Hand",
+      "mantra": "Gießen & Schneiden",
+      "function": "Human Gate · Verantwortung · Freigabe",
+      "properties": [
+        "garden",
+        "human"
+      ],
+      "color": "#f472b6",
+      "glyph": "⚘",
+      "emblem": "assets/pantheon/emblems/garden__human.svg",
+      "thumb": "assets/pantheon/emblems/garden__human.svg",
+      "slot": "pack"
+    }
+  ]
+}
