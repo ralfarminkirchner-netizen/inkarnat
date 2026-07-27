@@ -16,7 +16,7 @@
 **Type:** Cormorant Garamond (display / archetype names) + Outfit (UI) + IBM Plex Mono (metrics).
 
 **Metaphor stack (one grammar):**
-1. Archetypen — stylized modern glyphs (Ganesha…Dwārapāla)
+1. Archetypen — stylized modern glyphs (Ishvara…Ganesha-Schwelle)
 2. Morphischer Ringkörper
 3. Flussfeld
 4. Autonomie-Matrix
@@ -25,14 +25,14 @@
 **Archetype ↔ Organ:**
 | # | Organ | Archetyp | Funktion |
 |---|--------|----------|----------|
-| 1 | Mandat | Ganesha | Pfadöffnung |
+| 1 | Mandat | Ishvara | Sinnfeld |
 | 2 | Builder | Vishvakarma | Form geben |
 | 3 | Review | Saraswati | Erkenntnis |
 | 4 | Security | Durga | Schild |
-| 5 | Repair | Shiva Nataraja | Verwandlung |
+| 5 | Repair | Shiva | Verwandlung (ohne Nataraja) |
 | 6 | Verifier | Agni | Feuer & Waage |
 | 7 | Governance | Vishnu | Orbit halten |
-| 8 | Human Gate | Dwārapāla | Mensch an der Schwelle |
+| 8 | Human Gate | Ganesha | Die Schwelle |
 
 **Motion:** soft particle incense; orbit dashes on archetype cards; no bounce.
 

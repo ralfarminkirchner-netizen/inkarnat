@@ -4,3 +4,5 @@ logs/
 __pycache__/
 *.pyc
 .env
+flagship/assets/pantheon/videos/*-archive.mp4
+flagship/assets/pantheon/thumbs/*-archive.jpg

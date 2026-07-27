@@ -11,7 +11,7 @@
     {
       "id": "deities",
       "label": "Gottheiten",
-      "desc": "Sakrale Funktions-Metaphern (Ganesha…Dwārapāla + Erweiterungen).",
+      "desc": "Sakrale Funktions-Metaphern. Ganesha=Schwelle. Shiva ohne Nataraja.",
       "mood": "sacred"
     },
     {
@@ -189,190 +189,6 @@
       "emblem": "assets/pantheon/emblems/abstract__human.svg",
       "thumb": "assets/pantheon/emblems/abstract__human.svg",
       "slot": "pack"
-    },
-    {
-      "id": "ganesha",
-      "pack": "deities",
-      "organId": "mandate",
-      "name": "GANESHA",
-      "epithet": "Pfadöffner",
-      "mantra": "Hindernis → Öffnung",
-      "function": "Mandat · Orientierung · Sinnfeld",
-      "properties": [
-        "orchestration",
-        "threshold",
-        "beginnings",
-        "obstacle-clearing"
-      ],
-      "color": "#f0c14a",
-      "glyph": "✧",
-      "emblem": "assets/pantheon/emblems/deities__mandate.svg",
-      "thumb": "assets/pantheon/thumbs/ganesha.jpg",
-      "slot": "pack",
-      "video": "assets/pantheon/videos/ganesha.mp4",
-      "duration": 8,
-      "camera": "orbit"
-    },
-    {
-      "id": "vishvakarma",
-      "pack": "deities",
-      "organId": "builder",
-      "name": "VISHVAKARMA",
-      "epithet": "Baumeister",
-      "mantra": "Stoff → Form",
-      "function": "Builder · Fertigung · Assemblierung",
-      "properties": [
-        "craft",
-        "structure",
-        "blueprint",
-        "making"
-      ],
-      "color": "#e8a54b",
-      "glyph": "✧",
-      "emblem": "assets/pantheon/emblems/deities__builder.svg",
-      "thumb": "assets/pantheon/thumbs/vishvakarma.jpg",
-      "slot": "pack",
-      "video": "assets/pantheon/videos/vishvakarma.mp4",
-      "duration": 8,
-      "camera": "crane"
-    },
-    {
-      "id": "saraswati",
-      "pack": "deities",
-      "organId": "review",
-      "name": "SARASWATI",
-      "epithet": "Erkenntnis",
-      "mantra": "Rauschen → Klarheit",
-      "function": "Review · Analyse · Wissen",
-      "properties": [
-        "knowledge",
-        "critique",
-        "clarity",
-        "arts"
-      ],
-      "color": "#5ecf9a",
-      "glyph": "✧",
-      "emblem": "assets/pantheon/emblems/deities__review.svg",
-      "thumb": "assets/pantheon/thumbs/saraswati.jpg",
-      "slot": "pack",
-      "video": "assets/pantheon/videos/saraswati.mp4",
-      "duration": 8,
-      "camera": "orbit"
-    },
-    {
-      "id": "durga",
-      "pack": "deities",
-      "organId": "security",
-      "name": "DURGA",
-      "epithet": "Schild",
-      "mantra": "Bedrohung → Grenze",
-      "function": "Security · Schutz · Abschirmung",
-      "properties": [
-        "protection",
-        "boundary",
-        "courage",
-        "isolation"
-      ],
-      "color": "#d4a017",
-      "glyph": "✧",
-      "emblem": "assets/pantheon/emblems/deities__security.svg",
-      "thumb": "assets/pantheon/thumbs/durga.jpg",
-      "slot": "pack",
-      "video": "assets/pantheon/videos/durga.mp4",
-      "duration": 8,
-      "camera": "push"
-    },
-    {
-      "id": "shiva",
-      "pack": "deities",
-      "organId": "repair",
-      "name": "SHIVA NATARAJA",
-      "epithet": "Verwandler",
-      "mantra": "Zerfall → Tanz",
-      "function": "Repair · Rekonstitution · Hot-swap",
-      "properties": [
-        "transformation",
-        "destruction-as-service",
-        "rhythm",
-        "renewal"
-      ],
-      "color": "#e07a3a",
-      "glyph": "✧",
-      "emblem": "assets/pantheon/emblems/deities__repair.svg",
-      "thumb": "assets/pantheon/thumbs/shiva.jpg",
-      "slot": "pack",
-      "video": "assets/pantheon/videos/shiva.mp4",
-      "duration": 8,
-      "camera": "crane"
-    },
-    {
-      "id": "agni",
-      "pack": "deities",
-      "organId": "verifier",
-      "name": "AGNI",
-      "epithet": "Feuer & Waage",
-      "mantra": "Behauptung → Prüfung",
-      "function": "Unabhängige Verifikation · Anti-Selbstbetrug",
-      "properties": [
-        "purification",
-        "measurement",
-        "truth-fire",
-        "scales"
-      ],
-      "color": "#f3d48b",
-      "glyph": "✧",
-      "emblem": "assets/pantheon/emblems/deities__verifier.svg",
-      "thumb": "assets/pantheon/thumbs/agni.jpg",
-      "slot": "pack",
-      "video": "assets/pantheon/videos/agni.mp4",
-      "duration": 8,
-      "camera": "orbit"
-    },
-    {
-      "id": "vishnu",
-      "pack": "deities",
-      "organId": "governance",
-      "name": "VISHNU",
-      "epithet": "Erhalter",
-      "mantra": "Chaos → Orbit",
-      "function": "Governance · Regelung · Balance",
-      "properties": [
-        "preservation",
-        "orbit",
-        "power-distribution",
-        "stability"
-      ],
-      "color": "#9b7bff",
-      "glyph": "✧",
-      "emblem": "assets/pantheon/emblems/deities__governance.svg",
-      "thumb": "assets/pantheon/thumbs/vishnu.jpg",
-      "slot": "pack",
-      "video": "assets/pantheon/videos/vishnu.mp4",
-      "duration": 8,
-      "camera": "orbit"
-    },
-    {
-      "id": "dvarapala",
-      "pack": "deities",
-      "organId": "human",
-      "name": "DWĀRAPĀLA",
-      "epithet": "Mensch an der Schwelle",
-      "mantra": "Autonomie → Autorität",
-      "function": "Human Gate · Verantwortung · Freigabe",
-      "properties": [
-        "human-authority",
-        "threshold",
-        "ethics",
-        "ratification"
-      ],
-      "color": "#e85d4c",
-      "glyph": "✧",
-      "emblem": "assets/pantheon/emblems/deities__human.svg",
-      "thumb": "assets/pantheon/thumbs/dvarapala.jpg",
-      "slot": "pack",
-      "video": "assets/pantheon/videos/dvarapala.mp4",
-      "duration": 8,
-      "camera": "push"
     },
     {
       "id": "technical__mandate",
@@ -1093,6 +909,183 @@
       "emblem": "assets/pantheon/emblems/garden__human.svg",
       "thumb": "assets/pantheon/emblems/garden__human.svg",
       "slot": "pack"
+    },
+    {
+      "id": "ishvara",
+      "pack": "deities",
+      "organId": "mandate",
+      "name": "ISHVARA",
+      "epithet": "Sinnfeld · Höchster Herr",
+      "mantra": "Vielheit → Einheit",
+      "function": "Mandat · Orientierung · Sinnfeld",
+      "properties": [
+        "sovereignty",
+        "orientation",
+        "purpose",
+        "still-point"
+      ],
+      "color": "#f0c14a",
+      "video": "assets/pantheon/videos/ishvara.mp4",
+      "thumb": "assets/pantheon/thumbs/ishvara.jpg",
+      "duration": 8,
+      "camera": "orbit",
+      "slot": "pack",
+      "note": "Mandat als Horizont — Zweck und Erlaubnisraum."
+    },
+    {
+      "id": "vishvakarma",
+      "pack": "deities",
+      "organId": "builder",
+      "name": "VISHVAKARMA",
+      "epithet": "Baumeister",
+      "mantra": "Stoff → Form",
+      "function": "Builder · Fertigung · Assemblierung",
+      "properties": [
+        "craft",
+        "structure",
+        "blueprint",
+        "making"
+      ],
+      "color": "#e8a54b",
+      "video": "assets/pantheon/videos/vishvakarma.mp4",
+      "thumb": "assets/pantheon/thumbs/vishvakarma.jpg",
+      "duration": 8,
+      "camera": "crane",
+      "slot": "pack",
+      "note": null
+    },
+    {
+      "id": "saraswati",
+      "pack": "deities",
+      "organId": "review",
+      "name": "SARASWATI",
+      "epithet": "Erkenntnis",
+      "mantra": "Rauschen → Klarheit",
+      "function": "Review · Analyse · Wissen",
+      "properties": [
+        "knowledge",
+        "critique",
+        "clarity",
+        "arts"
+      ],
+      "color": "#5ecf9a",
+      "video": "assets/pantheon/videos/saraswati.mp4",
+      "thumb": "assets/pantheon/thumbs/saraswati.jpg",
+      "duration": 8,
+      "camera": "orbit",
+      "slot": "pack",
+      "note": null
+    },
+    {
+      "id": "durga",
+      "pack": "deities",
+      "organId": "security",
+      "name": "DURGA",
+      "epithet": "Schild",
+      "mantra": "Bedrohung → Grenze",
+      "function": "Security · Schutz · Abschirmung",
+      "properties": [
+        "protection",
+        "boundary",
+        "courage",
+        "isolation"
+      ],
+      "color": "#d4a017",
+      "video": "assets/pantheon/videos/durga.mp4",
+      "thumb": "assets/pantheon/thumbs/durga.jpg",
+      "duration": 8,
+      "camera": "push",
+      "slot": "pack",
+      "note": null
+    },
+    {
+      "id": "shiva",
+      "pack": "deities",
+      "organId": "repair",
+      "name": "SHIVA",
+      "epithet": "Verwandler",
+      "mantra": "Zerfall → Erneuerung",
+      "function": "Repair · Rekonstitution · Hot-swap",
+      "properties": [
+        "transformation",
+        "destruction-as-service",
+        "stillness",
+        "renewal"
+      ],
+      "color": "#e07a3a",
+      "video": "assets/pantheon/videos/shiva.mp4",
+      "thumb": "assets/pantheon/thumbs/shiva.jpg",
+      "duration": 8,
+      "camera": "orbit",
+      "slot": "pack",
+      "note": "Shiva — nicht Nataraja. Stille Kraft der Verwandlung, kein Tanz-Klischee."
+    },
+    {
+      "id": "agni",
+      "pack": "deities",
+      "organId": "verifier",
+      "name": "AGNI",
+      "epithet": "Feuer & Waage",
+      "mantra": "Behauptung → Prüfung",
+      "function": "Unabhängige Verifikation · Anti-Selbstbetrug",
+      "properties": [
+        "purification",
+        "measurement",
+        "truth-fire",
+        "scales"
+      ],
+      "color": "#f3d48b",
+      "video": "assets/pantheon/videos/agni.mp4",
+      "thumb": "assets/pantheon/thumbs/agni.jpg",
+      "duration": 8,
+      "camera": "orbit",
+      "slot": "pack",
+      "note": null
+    },
+    {
+      "id": "vishnu",
+      "pack": "deities",
+      "organId": "governance",
+      "name": "VISHNU",
+      "epithet": "Erhalter",
+      "mantra": "Chaos → Orbit",
+      "function": "Governance · Regelung · Balance",
+      "properties": [
+        "preservation",
+        "orbit",
+        "power-distribution",
+        "stability"
+      ],
+      "color": "#9b7bff",
+      "video": "assets/pantheon/videos/vishnu.mp4",
+      "thumb": "assets/pantheon/thumbs/vishnu.jpg",
+      "duration": 8,
+      "camera": "orbit",
+      "slot": "pack",
+      "note": null
+    },
+    {
+      "id": "ganesha",
+      "pack": "deities",
+      "organId": "human",
+      "name": "GANESHA",
+      "epithet": "Die Schwelle",
+      "mantra": "Hindernis → Durchgang · Autonomie → Autorität",
+      "function": "Human Gate · Schwelle · Freigabe",
+      "properties": [
+        "threshold",
+        "obstacle-clearing",
+        "human-authority",
+        "ratification",
+        "beginnings"
+      ],
+      "color": "#e85d4c",
+      "video": "assets/pantheon/videos/ganesha.mp4",
+      "thumb": "assets/pantheon/thumbs/ganesha.jpg",
+      "duration": 8,
+      "camera": "orbit",
+      "slot": "pack",
+      "note": "Ganesha IST die Schwelle — nicht Dekoration am Mandat. Hier endet Autonomie in Autorität."
     }
   ]
 }

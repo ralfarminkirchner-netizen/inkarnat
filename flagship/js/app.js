@@ -809,7 +809,7 @@
   function organBlurb(id) {
     const map = {
       mandate:
-        'Ohne Mandat ist Autonomie nur Drift. Hier liegt Zweck, Erlaubnis und das, was bewusst nicht erlaubt ist.',
+        'Ohne Mandat (Ishvara/Sinnfeld) ist Autonomie nur Drift. Hier liegt Zweck und Erlaubnis — nicht die Schwelle.',
       builder:
         'Der Builder materialisiert. Hohe Last hier ohne Review/Verifier erzeugt elegante Halluzinationen.',
       review:
@@ -817,13 +817,13 @@
       security:
         'Security schützt Grenzen. Zu viel Isolation erstickt Evidenz; zu wenig macht Ratifikation wertlos.',
       repair:
-        'Repair ist ehrliche Rekonstitution. Systeme ohne Repair-Pfad verstecken Verfall in Workarounds.',
+        'Shiva (ohne Nataraja): ehrliche Rekonstitution. Systeme ohne Repair-Pfad verstecken Verfall in Workarounds.',
       verifier:
         'Unabhängige Verifikation bricht Selbstbetrug. Morph B stärkt genau diesen Pfad.',
       governance:
-        'Governance regelt Orbit und Macht — sie ersetzt nicht die Human Gate.',
+        'Governance regelt Orbit und Macht — sie ersetzt nicht die Schwelle.',
       human:
-        'Human Gate = Autorität. Autonomie der anderen Organe endet hier, wenn es verbindlich wird.',
+        'Ganesha IST die Schwelle. Human Gate = Autorität. Autonomie der anderen Organe endet hier, wenn es verbindlich wird.',
     };
     return map[id] || '';
   }

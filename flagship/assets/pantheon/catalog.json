@@ -1,7 +1,7 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "title": "INKARNAT Pantheon",
-  "thesis": "Eine Grammatik, viele Häuser. Packs = alternative Home-Doors zu denselben Organ-Funktionen.",
+  "thesis": "Ganesha = Schwelle (Human Gate). Shiva = Verwandlung ohne Nataraja. Eine Grammatik, viele Häuser.",
   "camera_presets": [
     {
       "id": "orbit",
@@ -26,23 +26,24 @@
   ],
   "core": [
     {
-      "id": "ganesha",
+      "id": "ishvara",
       "organId": "mandate",
-      "name": "GANESHA",
-      "epithet": "Pfadöffner",
-      "mantra": "Hindernis → Öffnung",
+      "name": "ISHVARA",
+      "epithet": "Sinnfeld · Höchster Herr",
+      "mantra": "Vielheit → Einheit",
       "function": "Mandat · Orientierung · Sinnfeld",
       "properties": [
-        "orchestration",
-        "threshold",
-        "beginnings",
-        "obstacle-clearing"
+        "sovereignty",
+        "orientation",
+        "purpose",
+        "still-point"
       ],
       "camera": "orbit",
-      "video": "assets/pantheon/videos/ganesha.mp4",
-      "thumb": "assets/pantheon/thumbs/ganesha.jpg",
+      "video": "assets/pantheon/videos/ishvara.mp4",
+      "thumb": "assets/pantheon/thumbs/ishvara.jpg",
       "color": "#f0c14a",
-      "duration": 8
+      "duration": 8,
+      "note": "Mandat als Horizont — Zweck und Erlaubnisraum."
     },
     {
       "id": "vishvakarma",
@@ -104,21 +105,22 @@
     {
       "id": "shiva",
       "organId": "repair",
-      "name": "SHIVA NATARAJA",
+      "name": "SHIVA",
       "epithet": "Verwandler",
-      "mantra": "Zerfall → Tanz",
+      "mantra": "Zerfall → Erneuerung",
       "function": "Repair · Rekonstitution · Hot-swap",
       "properties": [
         "transformation",
         "destruction-as-service",
-        "rhythm",
+        "stillness",
         "renewal"
       ],
-      "camera": "crane",
+      "camera": "orbit",
       "video": "assets/pantheon/videos/shiva.mp4",
       "thumb": "assets/pantheon/thumbs/shiva.jpg",
       "color": "#e07a3a",
-      "duration": 8
+      "duration": 8,
+      "note": "Shiva — nicht Nataraja. Stille Kraft der Verwandlung, kein Tanz-Klischee."
     },
     {
       "id": "agni",
@@ -159,24 +161,25 @@
       "duration": 8
     },
     {
-      "id": "dvarapala",
+      "id": "ganesha",
       "organId": "human",
-      "name": "DWĀRAPĀLA",
-      "epithet": "Mensch an der Schwelle",
-      "mantra": "Autonomie → Autorität",
-      "function": "Human Gate · Verantwortung · Freigabe",
+      "name": "GANESHA",
+      "epithet": "Die Schwelle",
+      "mantra": "Hindernis → Durchgang · Autonomie → Autorität",
+      "function": "Human Gate · Schwelle · Freigabe",
       "properties": [
-        "human-authority",
         "threshold",
-        "ethics",
-        "ratification"
+        "obstacle-clearing",
+        "human-authority",
+        "ratification",
+        "beginnings"
       ],
-      "camera": "push",
-      "video": "assets/pantheon/videos/dvarapala.mp4",
-      "thumb": "assets/pantheon/thumbs/dvarapala.jpg",
+      "camera": "orbit",
+      "video": "assets/pantheon/videos/ganesha.mp4",
+      "thumb": "assets/pantheon/thumbs/ganesha.jpg",
       "color": "#e85d4c",
       "duration": 8,
-      "note": "Keine Gottheit ersetzt den Menschen hier."
+      "note": "Ganesha IST die Schwelle — nicht Dekoration am Mandat. Hier endet Autonomie in Autorität."
     }
   ],
   "extended": [
@@ -184,10 +187,10 @@
       "id": "shiva-featured",
       "aliasOf": "shiva",
       "organId": "repair",
-      "name": "SHIVA NATARAJA",
-      "epithet": "Verwandler · Tanz",
-      "mantra": "Zerfall → Tanz",
-      "function": "Repair · Transformation · Rhythmus",
+      "name": "SHIVA",
+      "epithet": "Verwandler · Stille",
+      "mantra": "Zerfall → Erneuerung",
+      "function": "Repair · Transformation",
       "properties": [
         "transformation",
         "destruction-as-service",
@@ -199,11 +202,12 @@
       "featured": true,
       "video": "assets/pantheon/videos/shiva.mp4",
       "thumb": "assets/pantheon/thumbs/shiva.jpg",
-      "duration": 8
+      "duration": 8,
+      "note": "Shiva ohne Nataraja — meditativ, kosmisch, Verwandlung."
     },
     {
       "id": "ishvara",
-      "organId": null,
+      "organId": "mandate",
       "name": "ISHVARA",
       "epithet": "Höchster Herr · Bewusstsein",
       "mantra": "Vielheit → Einheit",
@@ -220,7 +224,7 @@
       "video": "assets/pantheon/videos/ishvara.mp4",
       "thumb": "assets/pantheon/thumbs/ishvara.jpg",
       "duration": 8,
-      "note": "Ishvara: der stille Herr über dem System — nicht Operator, sondern Horizont."
+      "note": "Auch als Mandats-Haut im Core belegt."
     },
     {
       "id": "parvati",
@@ -335,6 +339,25 @@
       "video": "assets/pantheon/videos/brahma.mp4",
       "thumb": "assets/pantheon/thumbs/brahma.jpg",
       "duration": 6
+    },
+    {
+      "id": "dvarapala",
+      "organId": null,
+      "name": "DWĀRAPĀLA",
+      "epithet": "Menschliche Torfigur (optional)",
+      "mantra": "Fleisch an der Tür",
+      "function": "Alternative Schwellen-Haut",
+      "properties": [
+        "human-form",
+        "threshold"
+      ],
+      "color": "#e85d4c",
+      "slot": "extended",
+      "featured": false,
+      "video": "assets/pantheon/videos/dvarapala.mp4",
+      "thumb": "assets/pantheon/thumbs/dvarapala.jpg",
+      "duration": 8,
+      "note": "Optional. Core-Schwelle ist Ganesha."
     }
   ],
   "reels": [
