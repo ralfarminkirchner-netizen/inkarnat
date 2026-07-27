@@ -1,0 +1,15 @@
+# Render Blueprint — https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: inkarnat
+    runtime: python
+    plan: free
+    region: frankfurt
+    buildCommand: "pip install -r requirements.txt || true"
+    startCommand: "python server.py"
+    envVars:
+      - key: INKARNAT_HOST
+        value: "0.0.0.0"
+      - key: PYTHON_VERSION
+        value: "3.12.0"
+    healthCheckPath: /api/health

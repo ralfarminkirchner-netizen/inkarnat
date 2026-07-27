@@ -13,7 +13,28 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 FLAGSHIP = ROOT / "flagship"
 PORT = int(os.environ.get("PORT", os.environ.get("INKARNAT_PORT", "8860")))
-HOST = os.environ.get("INKARNAT_HOST", "127.0.0.1")
+
+
+def _default_host() -> str:
+    # Cloud platforms inject PORT and expect 0.0.0.0
+    if os.environ.get("INKARNAT_HOST"):
+        return os.environ["INKARNAT_HOST"]
+    cloud = any(
+        os.environ.get(k)
+        for k in (
+            "RENDER",
+            "RENDER_SERVICE_ID",
+            "FLY_APP_NAME",
+            "RAILWAY_ENVIRONMENT",
+            "RAILWAY_PROJECT_ID",
+        )
+    )
+    if cloud or ("PORT" in os.environ):
+        return "0.0.0.0"
+    return "127.0.0.1"
+
+
+HOST = _default_host()
 
 HOME = Path.home()
 
