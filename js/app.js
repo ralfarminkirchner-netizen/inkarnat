@@ -340,6 +340,7 @@
     // always keep catalog warm so organ skins work outside shrine
     const ensure = P.catalog ? Promise.resolve(P.catalog) : P.load();
     ensure.then(() => {
+      const layer = document.getElementById('pantheonLayer');
       if (isArch) {
         try {
           const q = new URLSearchParams(location.search);
@@ -353,8 +354,8 @@
         // pass organ skins into render
         P.projectSkins = state.project.organSkins || {};
         P.getProject = () => state.project;
-        P.show(true);
-      } else {
+        if (!layer || layer.hidden || !layer.dataset.mounted) P.show(true);
+      } else if (!layer || !layer.hidden) {
         P.show(false);
       }
     });
