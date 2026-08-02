@@ -15,6 +15,10 @@
     { name: 'Hermes / misc 8788', port: 8788, path: '/', kind: 'hermes' },
   ];
 
+  const STATIC_HOST =
+    /\.github\.io$/i.test(global.location?.hostname || '') ||
+    new URLSearchParams(global.location?.search || '').get('runtime') === 'pages';
+
   async function probe(port, path) {
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), 450);
@@ -35,6 +39,15 @@
   }
 
   async function scanLocal() {
+    if (STATIC_HOST) {
+      return KNOWN.map((service) => ({
+        ...service,
+        up: false,
+        detail: 'nur im lokalen Servermodus',
+        url: null,
+      }));
+    }
+
     const results = [];
     for (const k of KNOWN) {
       const r = await probe(k.port, k.path);
@@ -61,6 +74,17 @@
   }
 
   async function fetchServerBridge() {
+    if (STATIC_HOST) {
+      return {
+        static: true,
+        services: [],
+        vaultSlim: null,
+        thunderbolt: null,
+        hermesHome: null,
+        note: 'GitHub Pages zeigt die statische Workbench. Lokale Port- und Dateisystem-Scans sind hier bewusst deaktiviert.',
+      };
+    }
+
     try {
       const res = await fetch('/api/bridge', { cache: 'no-store' });
       if (!res.ok) throw new Error('bridge ' + res.status);
@@ -74,6 +98,7 @@
 
   global.InkarnatBridge = {
     KNOWN,
+    mode: STATIC_HOST ? 'static' : 'server',
     scanLocal,
     vaultHints,
     fetchServerBridge,

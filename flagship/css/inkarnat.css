@@ -1176,3 +1176,98 @@ textarea:focus, input[type="text"]:focus {
   border-radius: 50%;
   pointer-events: none;
 }
+
+@media (max-width: 600px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  #app {
+    width: 100%;
+    max-width: 100%;
+    height: 100dvh;
+    overflow: hidden;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(240px, 34vh) minmax(0, 1fr) auto;
+  }
+
+  .topbar,
+  .stage-wrap,
+  .inspector,
+  .bottom {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .topbar {
+    flex-wrap: wrap;
+    align-content: center;
+    gap: 6px 8px;
+    padding: 8px 10px;
+  }
+  .brand {
+    order: 1;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .brand-mark { width: 24px; height: 24px; }
+  .brand small { display: none; }
+  .pill { order: 2; flex: 0 0 auto; }
+  .top-spacer { display: none; }
+  .tabs {
+    order: 3;
+    flex: 1 1 100%;
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+  }
+  .tab { padding: 6px 8px; font-size: 10px; }
+  .topbar > .btn {
+    order: 4;
+    flex: 1 1 calc(33.333% - 6px);
+    min-width: 0;
+    padding: 7px 6px;
+    white-space: nowrap;
+  }
+
+  .stage-wrap { overflow: hidden; }
+  .pantheon-bar { gap: 8px; padding: 10px 12px; }
+  .pantheon-title,
+  .pantheon-controls,
+  .pantheon-stage,
+  .pack-strip { min-width: 0; max-width: 100%; }
+  .pantheon-stage { padding: 12px 12px 24px; }
+  .pack-strip { width: 100%; padding-inline: 12px; }
+
+  .inspector {
+    min-height: 0;
+  }
+  .panel h3,
+  .bridge-item {
+    gap: 8px;
+  }
+  .bridge-item > * {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .bottom {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 8px;
+    padding: 8px 10px;
+    align-items: start;
+  }
+  .bottom > * { min-width: 0; }
+  .speed-group button { padding-inline: 5px; }
+  .lifecycle button { min-width: 0; font-size: 8px; }
+  .ab-strip { grid-column: 1 / -1; }
+
+  #toast {
+    bottom: 12px;
+    max-width: calc(100vw - 24px);
+    text-align: center;
+  }
+}
