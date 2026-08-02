@@ -419,13 +419,16 @@
     if (!body || !head) return;
 
     if (state.inspectorMode === 'bridge') {
-      head.innerHTML = `<h2>Ökosystem-Bridge</h2><p>Read-only Scan lokaler ADHS-OS / Instrument-Ports. Keine Writes.</p>`;
+      const staticMode = B.mode === 'static';
+      head.innerHTML = staticMode
+        ? `<h2>Ökosystem-Bridge</h2><p>Statische Pages-Ansicht · Bridge deaktiviert · keine Netzwerk-Scans.</p>`
+        : `<h2>Ökosystem-Bridge</h2><p>Read-only Scan lokaler ADHS-OS / Instrument-Ports. Keine Writes.</p>`;
       const br = state.project.bridge;
       const services = (br.scan && br.scan.local) || [];
       const server = (br.scan && br.scan.server) || {};
       body.innerHTML = `
         <div class="panel">
-          <h3>Lokale Dienste <button class="btn ghost" id="btnRescan" style="padding:2px 8px">Rescan</button></h3>
+          <h3>Lokale Dienste <button class="btn ghost" id="btnRescan" style="padding:2px 8px" ${staticMode ? 'disabled' : ''}>${staticMode ? 'Pages-Modus' : 'Rescan'}</button></h3>
           <div id="bridgeList">${
             services.length
               ? services
@@ -435,7 +438,7 @@
                       ${
                         s.up
                           ? `<a class="up" href="${s.url}" target="_blank" rel="noopener">online ↗</a>`
-                          : `<span class="down">still</span>`
+                          : `<span class="down">${s.detail || 'still'}</span>`
                       }
                     </div>`
                   )
@@ -460,7 +463,7 @@
             Autorität = Recht, verbindlich zu entscheiden. Ratifikation bleibt menschlich.
           </p>
         </div>`;
-      $('#btnRescan')?.addEventListener('click', () => runBridgeScan());
+      if (!staticMode) $('#btnRescan')?.addEventListener('click', () => runBridgeScan());
       return;
     }
 
@@ -860,14 +863,19 @@
   }
 
   async function runBridgeScan() {
-    toast('Bridge-Scan…');
+    const staticMode = B.mode === 'static';
+    toast(staticMode ? 'Pages-Modus: Bridge deaktiviert' : 'Bridge-Scan…');
     try {
       const scan = await B.fullScan();
       state.project.bridge.scan = scan;
       state.project.bridge.lastScan = scan.at;
-      E.pushLog(state.project, 'Bridge-Scan: ' + scan.local.filter((x) => x.up).length + ' online', 'sys');
+      E.pushLog(
+        state.project,
+        staticMode ? 'Pages-Modus: Bridge deaktiviert' : 'Bridge-Scan: ' + scan.local.filter((x) => x.up).length + ' online',
+        'sys'
+      );
       if (state.inspectorMode === 'bridge') refreshChrome();
-      toast('Scan fertig');
+      toast(staticMode ? 'Statische Workbench aktiv' : 'Scan fertig');
     } catch (e) {
       toast('Scan fehlgeschlagen');
     }
